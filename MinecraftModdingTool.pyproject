@@ -1,0 +1,22 @@
+{
+    "files": [
+        "main.py",
+        "mctool/__init__.py",
+        "mctool/uiutil.py",
+        "mctool/core.py",
+        "mctool/widgets.py",
+        "mctool/atlas.py",
+        "mctool/explorer.py",
+        "mctool/launcher.py",
+        "mctool/prep_source.py",
+        "ui/launcher.ui",
+        "ui/explorer.ui",
+        "ui/atlas_editor.ui",
+        "BASE.zip",
+        "assets/app_icon.png",
+        "assets/app_icon.ico",
+        "mctool/loc_editor.py",
+        "mctool/arc_tool.py",
+        "mctool/texturepack_nested_editor.py"
+    ]
+}
